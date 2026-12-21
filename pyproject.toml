@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lz77"
+version = "1.0.0"
+description = "Zero-dependency LZ77 sliding-window compressor: encode/decode triples, framed file format, CLI (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+lz77 = "lz77.lz77:main"
